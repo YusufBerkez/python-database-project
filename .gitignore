@@ -1,0 +1,11 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Working databases and logs generated at runtime
+# (allergen_seed.db is intentionally tracked as the read-only catalog seed)
+kitchen.db
+*.log
+.env
