@@ -3,7 +3,7 @@
 * **Student ID:** 2409111031
 * **GitHub:** zehranurak
 * **Role:** Flask web interface and Neo4j two-hop graph module
-* **Branch / Pull Request:** `feature/web-graph` -> \[PR link]
+* **Branch / Pull Request:**`feature/web-graph` -> https://github.com/YusufBerkez/python-database-project/pull/3
 
 ## Files I Wrote
 
